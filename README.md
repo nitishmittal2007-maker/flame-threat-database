@@ -20,11 +20,12 @@ A secure, searchable intelligence repository for the Fantastic Four. Investigato
 - Threat classification (Low to Critical) with a mandatory reason and full history
 - Incident linking between incidents and villains
 - Search and filters by name, ability, location, level and status, with full profile history
+- Includes map from leaflet.js to show location of villains in real map
 
 ## Tech Stack
 | Layer | Technology |
 |---|---|
-| Frontend | React, Tailwind CSS |
+| Frontend | React, Tailwind CSS, leaflet.js |
 | Backend | Node.js, Express, REST APIs, JWT |
 | Database | PostgreSQL |
 | Tools | Git & GitHub, Postman, VS Code, Figma |
