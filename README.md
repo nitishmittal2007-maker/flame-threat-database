@@ -56,7 +56,7 @@ npm run dev              # http://localhost:5000
 See [server/README.md](server/README.md) for the full API list.
 
 ## Team Workflow
-- Never commit directly to `main`. Create a branch such as `feature/villain-profiles`.
+- Never commit directly to `master`. Create a branch such as `feature/villain-profiles`.
 - Open a Pull Request and have a teammate review it before merging.
 - Never commit `.env`. Share settings through `.env.example`.
 
