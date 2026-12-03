@@ -15,7 +15,7 @@ A secure, searchable intelligence repository for the Fantastic Four. Investigato
 
 ## Features
 - Secure login with roles (analyst, administrator) using JWT
-- Villain profiles: name, abilities, affiliations, last known location, status
+- Villain profiles: name, picture, abilities, affiliations, last known location, status
 - Intelligence reports: sightings and eyewitness accounts
 - Threat classification (Low to Critical) with a mandatory reason and full history
 - Incident linking between incidents and villains
