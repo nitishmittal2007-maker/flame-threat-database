@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241a12"/><stop offset="1" stop-color="#0b0907"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#ff7a0d" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a0d" stop-opacity="0"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1510"/><stop offset="1" stop-color="#050403"/></linearGradient>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#glow)"/>
+<g stroke="#ff7a0d" stroke-opacity=".12" stroke-width="1"><path d="M0 90H400M0 190H400M0 290H400M0 390H400M100 0V500M200 0V500M300 0V500"/></g><path d="M20 500C40 410 120 372 200 366C280 372 360 410 380 500Z" fill="url(#body)" stroke="#ff7a0d" stroke-opacity=".5" stroke-width="2"/>
+<path d="M200 62C138 62 104 128 106 196C108 262 140 312 200 322C260 312 292 262 294 196C296 128 262 62 200 62Z" fill="url(#body)" stroke="#ff7a0d" stroke-opacity=".6" stroke-width="2"/>
+<path d="M200 118C160 124 148 180 158 226C168 268 232 268 242 226C252 180 240 124 200 118Z" fill="#000"/><g fill="#ff7a0d" style="filter:drop-shadow(0 0 6px #ff7a0d)"><ellipse cx="170" cy="188" rx="13" ry="6" transform="rotate(-8 170 188)"/><ellipse cx="230" cy="188" rx="13" ry="6" transform="rotate(8 230 188)"/></g><text x="200" y="478" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="4" fill="#ff7a0d" fill-opacity=".7">NO IMAGE ON FILE</text>
+</svg>
