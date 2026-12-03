@@ -24,7 +24,7 @@ A secure, searchable intelligence repository for the Fantastic Four. Investigato
 ## Tech Stack
 | Layer | Technology |
 |---|---|
-| Frontend | React, Tailwind CSS (in progress) |
+| Frontend | React, Tailwind CSS |
 | Backend | Node.js, Express, REST APIs, JWT |
 | Database | PostgreSQL |
 | Tools | Git & GitHub, Postman, VS Code, Figma |
